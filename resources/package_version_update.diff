@@ -1,0 +1,38 @@
+--- pom.xml	2025-11-10 17:34:17.000000000 +0530
++++ pom.xml	2025-11-10 17:34:17.000000000 +0530
+@@ -4,7 +4,7 @@
+ 
+     <groupId>com.example</groupId>
+     <artifactId>spring-mail-demo</artifactId>
+-    <version>1.0-SNAPSHOT</version>
++    <version>2.0-SNAPSHOT</version>
+     <packaging>jar</packaging>
+ 
+     <name>spring-mail-demo</name>
+@@ -59,6 +59,6 @@
+     <dependency>
+         <groupId>com.fasterxml.jackson.core</groupId>
+         <artifactId>jackson-databind</artifactId>
+-        <version>2.10.5.1</version>
++        <version>2.20.1</version>
+     </dependency>
+ </dependencies>
+--- package.json	2025-11-10 21:31:00.000000000 +0530
++++ package.json	2025-11-10 21:31:00.000000000 +0530
+@@ -1,6 +1,6 @@
+ {
+   "name": "js_vuln_test",
+-  "version": "1.0.0",
++  "version": "2.0.0",
+   "main": "index.js",
+   "scripts": {
+     "test": "echo \"Error: no test specified\" && exit 1"
+@@ -13,7 +13,7 @@
+     "handlebars": "4.7.8",
+     "minimist": "1.2.6",
+     "mongodb": "^3.5.9",
+-    "mongoose": "4.2.4",
++    "mongoose": "8.19.0",
+     "lodash": "4.17.4",
+     "extend": "3.0.0",
+     "fsevents": "1.2.13"
